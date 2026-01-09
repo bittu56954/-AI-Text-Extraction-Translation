@@ -1,0 +1,11 @@
+streamlit
+opencv-python-headless
+numpy
+Pillow
+pytesseract
+PyPDF2
+deep-translator
+SpeechRecognition
+moviepy
+requests
+imageio-ffmpeg
